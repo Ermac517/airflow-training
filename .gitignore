@@ -1,0 +1,5 @@
+.env
+*.log
+logs/scheduler/latest
+__pycache__/
+*.py[cod]

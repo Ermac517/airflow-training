@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,phone,age,gender,city,state,country,sign_up_date,status,segment
+1,Yuki,Patel,yuki.patel1@example.com,+81-6381612345,55,Male,New York,New York,USA,2023-07-26,Active,Standard
+2,Yuki,Garcia,yuki.garcia2@example.com,+61-8118266769,59,Other,London,England,UK,2022-10-27,Active,Standard
+3,Tariq,Roy,tariq.roy3@example.com,+1-6748056049,45,Other,Hyderabad,Telangana,India,2022-05-28,Active,Standard
+4,Aisha,Gonzales,aisha.gonzales4@example.com,+91-6913956200,40,Male,Vancouver,British Columbia,Canada,2022-03-02,Active,Premium
+5,Samir,Verma,samir.verma5@example.com,+1-8646642522,54,Male,Berlin,Berlin,Germany,2021-02-27,Inactive,Standard
+6,Hiro,Mehta,hiro.mehta6@example.com,+971-7604152749,43,Female,Madrid,Madrid,Spain,2022-08-23,Active,Standard
+7,Marco,Miller,marco.miller7@example.com,+44-7695672960,20,Female,Chicago,Illinois,USA,2023-04-18,Active,Standard
+8,Julia,Bakshi,julia.bakshi8@example.com,+81-6504591139,41,Male,London,England,UK,2021-01-28,Active,Standard
+9,Mina,Kaur,mina.kaur9@example.com,+34-9572946191,46,Other,Sydney,New South Wales,Australia,2021-04-02,Active,Premium
+10,Ben,Santos,ben.santos10@example.com,+91-9985368185,49,Female,New York,New York,USA,2023-06-30,Active,Standard
+11,Samir,Silva,samir.silva11@example.com,+971-9331382098,52,Other,Bengaluru,Karnataka,India,2021-02-19,Active,Premium
+12,Ethan,Reddy,ethan.reddy12@example.com,+44-9348949320,48,Male,Osaka,Osaka,Japan,2023-03-03,Active,Standard
+13,John,Kapoor,john.kapoor13@example.com,+61-9566275987,20,Other,Vancouver,British Columbia,Canada,2023-11-07,Inactive,Basic
+14,Sara,Kaur,sara.kaur14@example.com,+49-6106529025,27,Male,Barcelona,Catalonia,Spain,2023-01-03,Active,Standard
+15,Julia,Clark,julia.clark15@example.com,+44-8734692735,43,Other,Toronto,Ontario,Canada,2023-07-17,Active,Basic
+16,Arjun,Hassan,arjun.hassan16@example.com,+971-9520759431,39,Male,Abu Dhabi,Abu Dhabi,UAE,2023-09-04,Inactive,Basic
+17,Jason,Jain,jason.jain17@example.com,+44-7486746017,47,Female,Manchester,England,UK,2022-08-10,Inactive,Standard
+18,Lucas,Lee,lucas.lee18@example.com,+91-9774232372,36,Female,Abu Dhabi,Abu Dhabi,UAE,2022-03-04,Active,Premium
+19,Isabella,Lee,isabella.lee19@example.com,+61-7590461174,58,Male,New York,New York,USA,2023-12-15,Active,Basic
+20,Daniel,Lopez,daniel.lopez20@example.com,+34-6109696234,52,Female,London,England,UK,2022-11-14,Active,Basic
+21,Hannah,Johnson,hannah.johnson21@example.com,+91-9813459019,36,Male,New York,New York,USA,2021-07-24,Inactive,Basic
+22,Sara,Ali,sara.ali22@example.com,+34-9398820354,60,Female,Bengaluru,Karnataka,India,2023-08-03,Active,Basic
+23,Chloe,Pereira,chloe.pereira23@example.com,+971-8798818646,19,Other,Munich,Bavaria,Germany,2023-12-26,Active,Standard
+24,Lucas,Clark,lucas.clark24@example.com,+44-9509299036,40,Other,Hyderabad,Telangana,India,2023-08-16,Active,Premium
+25,Nadia,Diaz,nadia.diaz25@example.com,+1-9957951437,55,Other,Bengaluru,Karnataka,India,2022-03-31,Active,Basic
+26,Ben,Anderson,ben.anderson26@example.com,+61-6916053071,19,Male,Bengaluru,Karnataka,India,2021-12-08,Active,Basic
+27,Maria,Santos,maria.santos27@example.com,+91-8865144253,26,Other,Munich,Bavaria,Germany,2023-09-11,Active,Basic
+28,Hannah,Hassan,hannah.hassan28@example.com,+81-9867486552,46,Male,San Francisco,California,USA,2023-02-19,Active,Standard
+29,Kim,Silva,kim.silva29@example.com,+49-9591633191,23,Other,Barcelona,Catalonia,Spain,2022-12-14,Active,Basic
+30,Chloe,Fernandez,chloe.fernandez30@example.com,+61-6432016255,57,Female,Sydney,New South Wales,Australia,2022-07-20,Active,Standard
+31,Maria,Popov,maria.popov31@example.com,+61-9926630847,34,Other,Madrid,Madrid,Spain,2023-10-31,Inactive,Standard
+32,Liam,Bose,liam.bose32@example.com,+34-6432363783,50,Other,Munich,Bavaria,Germany,2021-04-03,Inactive,Premium
+33,Meera,Khan,meera.khan33@example.com,+971-8200713353,24,Male,Abu Dhabi,Abu Dhabi,UAE,2021-11-06,Active,Premium
+34,Neha,Mehta,neha.mehta34@example.com,+34-6260165260,28,Female,Toronto,Ontario,Canada,2023-11-04,Active,Premium
+35,Marco,Brown,marco.brown35@example.com,+1-6463346497,59,Female,Chicago,Illinois,USA,2022-08-09,Active,Standard
+36,Aisha,Davis,aisha.davis36@example.com,+34-8604682913,45,Male,Sydney,New South Wales,Australia,2023-10-22,Inactive,Basic
+37,Hiro,Ali,hiro.ali37@example.com,+34-7611872094,50,Other,Munich,Bavaria,Germany,2022-11-06,Active,Standard
+38,Chloe,Kim,chloe.kim38@example.com,+34-7176924587,48,Male,Mumbai,Maharashtra,India,2022-07-31,Active,Premium
+39,Omar,Chowdhury,omar.chowdhury39@example.com,+61-6054232581,23,Female,Chicago,Illinois,USA,2022-10-25,Inactive,Standard
+40,John,Singh,john.singh40@example.com,+34-8544950310,52,Other,Toronto,Ontario,Canada,2023-06-15,Active,Standard
+41,Sara,Diaz,sara.diaz41@example.com,+44-7393672622,31,Male,Berlin,Berlin,Germany,2022-08-22,Inactive,Standard
+42,Emma,Hassan,emma.hassan42@example.com,+971-9674423951,26,Other,Tokyo,Tokyo,Japan,2021-10-02,Active,Basic
+43,Jonas,Novak,jonas.novak43@example.com,+81-9640502019,20,Male,Osaka,Osaka,Japan,2021-06-15,Active,Standard
+44,Emma,Wilson,emma.wilson44@example.com,+1-9635226547,24,Male,Tokyo,Tokyo,Japan,2022-01-25,Inactive,Basic
+45,Ethan,Gupta,ethan.gupta45@example.com,+49-8278492010,25,Other,Abu Dhabi,Abu Dhabi,UAE,2022-02-26,Active,Premium
+46,Carlos,Costa,carlos.costa46@example.com,+971-9121010752,49,Male,Bengaluru,Karnataka,India,2021-05-06,Active,Premium
+47,Leila,Ali,leila.ali47@example.com,+61-8088404035,38,Male,Munich,Bavaria,Germany,2023-10-26,Active,Premium
+48,Elena,Rahman,elena.rahman48@example.com,+91-7229716022,32,Male,Delhi,Delhi,India,2021-03-23,Active,Basic
+49,Leila,Gupta,leila.gupta49@example.com,+44-8666279099,27,Male,Hyderabad,Telangana,India,2022-02-15,Active,Basic
+50,Kevin,Kaur,kevin.kaur50@example.com,+61-8808213090,30,Female,Munich,Bavaria,Germany,2021-08-17,Active,Basic
