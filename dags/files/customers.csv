@@ -49,3 +49,5 @@ customer_id,first_name,last_name,email,phone,age,gender,city,state,country,sign_
 48,Elena,Rahman,elena.rahman48@example.com,+91-7229716022,32,Male,Delhi,Delhi,India,2021-03-23,Active,Basic
 49,Leila,Gupta,leila.gupta49@example.com,+44-8666279099,27,Male,Hyderabad,Telangana,India,2022-02-15,Active,Basic
 50,Kevin,Kaur,kevin.kaur50@example.com,+61-8808213090,30,Female,Munich,Bavaria,Germany,2021-08-17,Active,Basic
+51,Nina,Sharma,nina.sharma51@example.com,+91-7012345678,29,Female,Pune,Maharashtra,India,2024-01-12,Active,Standard
+52,Oliver,Martinez,oliver.martinez52@example.com,+1-4155550198,42,Male,San Francisco,California,USA,2024-02-08,Active,Premium
